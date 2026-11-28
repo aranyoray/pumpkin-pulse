@@ -1,0 +1,83 @@
+:root {
+  color-scheme: dark;
+  font-family: var(--font-cinzel), Georgia, serif;
+  background: #050507;
+  color: #eee6da;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html, body, #app { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { background: #050507; }
+button { font: inherit; }
+
+#app { position: fixed; inset: 0; isolation: isolate; }
+#scene { position: absolute; inset: 0; width: 100%; height: 100%; }
+.vignette { position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 0 180px 45px rgba(0,0,0,.78); }
+
+.masthead { position: absolute; top: 24px; left: 0; right: 0; text-align: center; pointer-events: none; }
+.masthead h1 { margin: 0; font-size: clamp(1.1rem, 2vw, 1.7rem); font-weight: 500; letter-spacing: .34em; text-transform: uppercase; color: #d5bd96; }
+.masthead p { margin: 7px 0 0; color: #9e90a0; font: 12px system-ui, sans-serif; letter-spacing: .14em; }
+
+.hud { position: absolute; inset: 0; pointer-events: none; }
+#hint { position: absolute; left: 50%; top: 18%; transform: translateX(-50%); width: min(90%, 700px); text-align: center; color: #d2c2b1; font-size: clamp(1rem, 2vw, 1.4rem); letter-spacing: .04em; text-shadow: 0 2px 12px #000; }
+#reading { position: absolute; left: 50%; bottom: 12%; transform: translateX(-50%); text-align: center; text-shadow: 0 3px 24px #000; }
+#bpm { display: block; font: 500 clamp(3.4rem, 8vw, 7.5rem)/.95 "Cinzel", Georgia, serif; font-variant-numeric: tabular-nums; letter-spacing: -.04em; color: #f7e7c8; }
+#reading-label { display: block; margin-top: 10px; color: #c6b59c; font: 12px system-ui, sans-serif; letter-spacing: .24em; text-transform: uppercase; }
+
+#fortune-panel { position: absolute; left: 50%; bottom: 7%; transform: translateX(-50%); width: min(90%, 820px); text-align: center; }
+#fortune { margin: 0; color: #e6d5b9; font-size: clamp(1.05rem, 2.1vw, 1.55rem); line-height: 1.55; text-shadow: 0 2px 12px #000; }
+#fortune .rate { color: #fff0c9; font-size: 1.25em; font-variant-numeric: tabular-nums; }
+#fortune .line { color: #cdb8d2; font-style: italic; }
+#ask-again { pointer-events: auto; margin-top: 18px; padding: 10px 24px; border: 1px solid #8f7654; border-radius: 999px; background: rgba(27,20,22,.8); color: #ead8b9; cursor: pointer; letter-spacing: .08em; }
+#ask-again:hover, #ask-again:focus-visible { background: #35272a; outline: 2px solid #d2ad70; outline-offset: 3px; }
+
+#camera-wrap { position: absolute; z-index: 3; left: 50%; top: 44%; bottom: auto; transform: translate(-50%, -50%); width: min(640px, 70vw); aspect-ratio: 4/3; max-height: 38vh; border: 1px solid rgba(205,181,148,.45); border-radius: 18px; overflow: hidden; background: #09090b; opacity: .9; box-shadow: 0 18px 60px rgba(0,0,0,.5); }
+#camera { width: 100%; height: 100%; object-fit: cover; transform: scaleX(-1); filter: brightness(1.12) contrast(1.05); }
+#roi-overlay { position: absolute; inset: 0; width: 100%; height: 100%; transform: scaleX(-1); pointer-events: none; }
+.capture-status { position: absolute; left: 10px; bottom: 10px; z-index: 2; padding: 4px 9px; border-radius: 999px; background: rgba(0,0,0,.68); color: #f4e7cd; font: 11px system-ui, sans-serif; letter-spacing: .05em; pointer-events: none; }
+#palm-guide { position: absolute; inset: 10%; width: 80%; height: 80%; opacity: .45; }
+#camera-wrap.quiet { opacity: .9; width: min(640px, 70vw); }
+
+#simulated { position: absolute; z-index: 5; top: 24px; right: 24px; padding: 8px 14px; border: 2px solid #f0a35e; color: #ffc27e; background: rgba(30,14,8,.76); font: 700 15px system-ui, sans-serif; letter-spacing: .2em; transform: rotate(3deg); }
+
+#debug { position: absolute; z-index: 4; left: 18px; top: 86px; width: min(420px, calc(100% - 36px)); padding: 12px; border: 1px solid #554953; border-radius: 8px; background: rgba(5,7,9,.85); color: #b9d8ca; font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: pre-wrap; }
+#debug canvas { width: 100%; height: 90px; margin-top: 8px; background: #080a0d; }
+
+#start-overlay { position: absolute; z-index: 10; inset: 0; display: grid; place-items: center; padding: 24px; background: rgba(3,3,6,.66); backdrop-filter: blur(8px); }
+.card { width: min(100%, 500px); padding: 36px; border: 1px solid #665366; border-radius: 18px; background: linear-gradient(145deg, rgba(30,23,31,.96), rgba(12,11,17,.96)); text-align: center; box-shadow: 0 24px 90px #000; }
+.card h2 { margin: 0 0 12px; color: #e4caa1; font-size: 2rem; font-weight: 500; letter-spacing: .08em; }
+.card p { color: #b9aab8; font: 15px/1.6 system-ui, sans-serif; }
+#start { margin-top: 14px; padding: 12px 28px; border: 1px solid #b49462; border-radius: 999px; background: #3b2c2a; color: #ffe4b5; cursor: pointer; letter-spacing: .06em; }
+#start:hover, #start:focus-visible { background: #573b32; outline: 2px solid #e7bd7b; outline-offset: 3px; }
+#start:disabled { opacity: .55; cursor: wait; }
+#error { color: #efb09a; font: 13px/1.5 system-ui, sans-serif; }
+
+.wellness { position: absolute; z-index: 6; bottom: 12px; left: 50%; transform: translateX(-50%); width: max-content; max-width: 88%; margin: 0; color: #9f9498; font: 11px system-ui, sans-serif; letter-spacing: .04em; text-align: center; pointer-events: none; }
+.cursor-hidden, .cursor-hidden * { cursor: none !important; }
+
+/* Proof mode: small ball, huge number, no decorative copy in the way. */
+#app.proof #reading { top: 53%; }
+#app.proof #bpm { font-size: clamp(6rem, 17vw, 15rem); }
+#app.proof #reading-label { font-size: 16px; }
+#app.proof #fortune-panel, #app.proof #hint { opacity: 0; }
+#app.proof #camera-wrap { opacity: .5; width: 220px; max-height: none; left: 22px; top: auto; bottom: 46px; transform: none; }
+
+@media (max-width: 620px) {
+  .masthead { top: 18px; }
+  #hint { top: 18%; }
+  #reading { bottom: 12%; top: auto; transform: translateX(-50%); }
+  #fortune-panel { bottom: 6%; }
+  #camera-wrap { width: min(640px, 92vw); left: 50%; top: 44%; bottom: auto; transform: translate(-50%, -50%); }
+  #camera-wrap.quiet { width: min(640px, 92vw); }
+  #app.proof #camera-wrap { width: 180px; left: 14px; top: auto; bottom: 48px; transform: none; }
+  #simulated { top: 16px; right: 14px; font-size: 11px; }
+  .card { padding: 26px 20px; }
+  .vignette { box-shadow: inset 0 0 90px 20px rgba(0,0,0,.7); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}
