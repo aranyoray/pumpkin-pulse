@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Wellness copy guard",
+  "description": "When app source or copy changes, check user-visible strings against the wellness rules.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["apps/**/*.ts", "apps/**/*.html"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "An app file changed. Check every user-visible string in the edited file against .kiro/steering/wellness-copy.md. If any string breaks the rules, rewrite it in the same tone and make sure a test runs checkWellnessCopy over it. Also confirm WELLNESS_NOTICE is still rendered. If everything is fine, say so in one line and change nothing."
+  }
+}

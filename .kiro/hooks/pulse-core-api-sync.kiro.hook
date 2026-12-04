@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "name": "Keep pulse-core docs in sync",
+  "description": "When pulse-core's public API changes, update its README and run all tests.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["packages/pulse-core/src/index.ts"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "pulse-core's public API file changed. Update packages/pulse-core/README.md so every exported function, type and event is documented with a short example an agent could build an app from. Update .kiro/steering/pulse-core-api.md if the usage snippet is now wrong. Then run pnpm -r test and fix anything the change broke in apps/."
+  }
+}
