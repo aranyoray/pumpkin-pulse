@@ -54,3 +54,11 @@ Nothing is uploaded, recorded, or persisted.
 This project was split out of the `seance-kit` monorepo as an independent app
 with its own history. The engine lives in `vendor/pulse-core` (same public API as
 before) so existing imports keep working unchanged.
+
+## Native iOS app
+
+A SwiftUI version of Pumpkin Pulse lives in [`ios/`](ios/README.md). It mirrors
+the web engine's design — camera → Vision face/hand tracking → band-pass filter
+→ FFT rate estimation → quality gate — and the same `≈`-then-gated reading
+contract. Open `ios/PumpkinPulse.xcodeproj` in Xcode 27+. A physical iPhone is
+required for real readings; the simulator has no camera.

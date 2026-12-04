@@ -1,0 +1,418 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		51606D5260AAC84A4FF236F1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 57DB02C8D8C5D8B6A404035B /* Assets.xcassets */; };
+		57301F19F4F8FAB4FBE89403 /* CameraPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13C400BA250F8C68DE4EB414 /* CameraPreview.swift */; };
+		579EF4D86ACBB424F47519EF /* PulseEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6DE9D56575A5DF1A28BA5A9 /* PulseEngine.swift */; };
+		7175F8EE13723DBB01B0A45B /* PulseEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A75DE7FF8105D18689B559E0 /* PulseEngineTests.swift */; };
+		80BA3B97D4FD18C570605054 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18FD5AE23C2CEC5D419162B /* ContentView.swift */; };
+		A9C5A1CEFF9B82553997A49B /* PumpkinPulseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFF869E4D7ACDC82BDCAB7BA /* PumpkinPulseApp.swift */; };
+		AB4C436E9CFFCB9FC29A8FEE /* Fortunes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04E40D202A1856E5FA217CF6 /* Fortunes.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C08677F2CD97F99143C1ADC6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1C217A8D6C77AAEFD7B862FC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 99BC4951DE88EA484433467A;
+			remoteInfo = PumpkinPulse;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		04E40D202A1856E5FA217CF6 /* Fortunes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fortunes.swift; sourceTree = "<group>"; };
+		13C400BA250F8C68DE4EB414 /* CameraPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreview.swift; sourceTree = "<group>"; };
+		309E214B4704F80727CBE8A5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		57DB02C8D8C5D8B6A404035B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		707FD1F31298F739F019B6D4 /* PumpkinPulse.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PumpkinPulse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A75DE7FF8105D18689B559E0 /* PulseEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulseEngineTests.swift; sourceTree = "<group>"; };
+		B18FD5AE23C2CEC5D419162B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D7D5031A96B79FA144331EC8 /* PumpkinPulseTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PumpkinPulseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6DE9D56575A5DF1A28BA5A9 /* PulseEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PulseEngine.swift; sourceTree = "<group>"; };
+		EFF869E4D7ACDC82BDCAB7BA /* PumpkinPulseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PumpkinPulseApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		411C75F2306AFD079A1C6FBE /* PumpkinPulse */ = {
+			isa = PBXGroup;
+			children = (
+				57DB02C8D8C5D8B6A404035B /* Assets.xcassets */,
+				13C400BA250F8C68DE4EB414 /* CameraPreview.swift */,
+				B18FD5AE23C2CEC5D419162B /* ContentView.swift */,
+				04E40D202A1856E5FA217CF6 /* Fortunes.swift */,
+				309E214B4704F80727CBE8A5 /* Info.plist */,
+				E6DE9D56575A5DF1A28BA5A9 /* PulseEngine.swift */,
+				EFF869E4D7ACDC82BDCAB7BA /* PumpkinPulseApp.swift */,
+			);
+			path = PumpkinPulse;
+			sourceTree = "<group>";
+		};
+		486B438E1671C1A51B2690FE = {
+			isa = PBXGroup;
+			children = (
+				411C75F2306AFD079A1C6FBE /* PumpkinPulse */,
+				76F26641B46485008787EBB9 /* PumpkinPulseTests */,
+				834E1CD178A910E7433DA44E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		76F26641B46485008787EBB9 /* PumpkinPulseTests */ = {
+			isa = PBXGroup;
+			children = (
+				A75DE7FF8105D18689B559E0 /* PulseEngineTests.swift */,
+			);
+			path = PumpkinPulseTests;
+			sourceTree = "<group>";
+		};
+		834E1CD178A910E7433DA44E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				707FD1F31298F739F019B6D4 /* PumpkinPulse.app */,
+				D7D5031A96B79FA144331EC8 /* PumpkinPulseTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5A3EB83A6909F187FD42BFB4 /* PumpkinPulseTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 33A2F2E1939433E76D4DA39D /* Build configuration list for PBXNativeTarget "PumpkinPulseTests" */;
+			buildPhases = (
+				8AC981480BB9BA3D205E2F07 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				40615AF37598D06473073B91 /* PBXTargetDependency */,
+			);
+			name = PumpkinPulseTests;
+			packageProductDependencies = (
+			);
+			productName = PumpkinPulseTests;
+			productReference = D7D5031A96B79FA144331EC8 /* PumpkinPulseTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		99BC4951DE88EA484433467A /* PumpkinPulse */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BBDBBA50477ACF31D2AE15B2 /* Build configuration list for PBXNativeTarget "PumpkinPulse" */;
+			buildPhases = (
+				4B4DBEA47685B7495F7E80F9 /* Sources */,
+				B73E707252DC210F2E43D8F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PumpkinPulse;
+			packageProductDependencies = (
+			);
+			productName = PumpkinPulse;
+			productReference = 707FD1F31298F739F019B6D4 /* PumpkinPulse.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1C217A8D6C77AAEFD7B862FC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 9EF06A42D5ACA343B85C2D0C /* Build configuration list for PBXProject "PumpkinPulse" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 486B438E1671C1A51B2690FE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 834E1CD178A910E7433DA44E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				99BC4951DE88EA484433467A /* PumpkinPulse */,
+				5A3EB83A6909F187FD42BFB4 /* PumpkinPulseTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B73E707252DC210F2E43D8F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51606D5260AAC84A4FF236F1 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4B4DBEA47685B7495F7E80F9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57301F19F4F8FAB4FBE89403 /* CameraPreview.swift in Sources */,
+				80BA3B97D4FD18C570605054 /* ContentView.swift in Sources */,
+				AB4C436E9CFFCB9FC29A8FEE /* Fortunes.swift in Sources */,
+				579EF4D86ACBB424F47519EF /* PulseEngine.swift in Sources */,
+				A9C5A1CEFF9B82553997A49B /* PumpkinPulseApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8AC981480BB9BA3D205E2F07 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7175F8EE13723DBB01B0A45B /* PulseEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		40615AF37598D06473073B91 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 99BC4951DE88EA484433467A /* PumpkinPulse */;
+			targetProxy = C08677F2CD97F99143C1ADC6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		36B53C5F4C33B9CF771D70DF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		650F9F6E2F3666BB08F89D33 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aranyoray.pumpkinpulse.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PumpkinPulse.app/PumpkinPulse";
+			};
+			name = Release;
+		};
+		A7CFA4B4AA1B68B16DE5BEB6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PumpkinPulse/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aranyoray.pumpkinpulse;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F1F397BEC80E418CA11C6B61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aranyoray.pumpkinpulse.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PumpkinPulse.app/PumpkinPulse";
+			};
+			name = Debug;
+		};
+		F73E3FC1129B9060B89CCBE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PumpkinPulse/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.aranyoray.pumpkinpulse;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FC14035417FE036F9CEE6162 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		33A2F2E1939433E76D4DA39D /* Build configuration list for PBXNativeTarget "PumpkinPulseTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1F397BEC80E418CA11C6B61 /* Debug */,
+				650F9F6E2F3666BB08F89D33 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9EF06A42D5ACA343B85C2D0C /* Build configuration list for PBXProject "PumpkinPulse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				36B53C5F4C33B9CF771D70DF /* Debug */,
+				FC14035417FE036F9CEE6162 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BBDBBA50477ACF31D2AE15B2 /* Build configuration list for PBXNativeTarget "PumpkinPulse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7CFA4B4AA1B68B16DE5BEB6 /* Debug */,
+				F73E3FC1129B9060B89CCBE9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1C217A8D6C77AAEFD7B862FC /* Project object */;
+}
